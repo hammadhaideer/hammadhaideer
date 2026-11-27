@@ -1,59 +1,41 @@
-<p align="center">
-  <img src="./assets/profile-hero.svg" width="100%" alt="Hammad Ali Haider — AI Engineer and M.S. Computer Science Researcher" />
-</p>
+# Hammad Ali Haider
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/hammad-ali-haider/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:hammadhaideerr@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://github.com/hammadhaideer">GitHub</a> &nbsp;·&nbsp;
-  Ürümqi, China
-</p>
+MSc Researcher in Computer Science · Xinjiang University, China
 
-## Profile
+I study how machine learning systems detect anomalies and remain reliable when operating conditions change. My work spans visual and time-series anomaly detection, foundation-model adaptation, and reproducible experimental evaluation.
 
-I am an **AI Engineer** and **M.S. candidate in Computer Science and Technology at Xinjiang University, China**. I work across applied AI engineering and research in computer vision, foundation models, and time-series learning.
+[Academic website](https://hammadhaideer.github.io/) · [University email](mailto:hammadhaideerr@stu.xju.edu.cn) · [ORCID](https://orcid.org/0009-0006-5678-9954) · [LinkedIn](https://www.linkedin.com/in/hammad-ali-haider/)
 
-My work includes reproducible model evaluation, visual anomaly-detection benchmarking, causal and online time-series evaluation, NLP model fine-tuning, and AI-agent workflows. I care about implementations that can be inspected, measured, and reproduced.
+## Research
 
-<p align="center">
-  <img src="./assets/focus-cards.svg" width="100%" alt="Research and engineering focus" />
-</p>
+- Computer vision and zero-shot visual anomaly detection.
+- Streaming time-series anomaly detection and careful evaluation of temporal scores.
+- Test-time adaptation, reliable foundation-model adaptation, and multimodal learning.
+- Reproducible evaluation and low-resource multilingual information retrieval.
 
-## Selected work
+I am developing interests in autonomous aerial robotics, reliable onboard perception, telemetry anomaly detection, and simulation-to-real adaptation. I am seeking opportunities to learn practical robotics engineering and physical experimentation.
 
-<p align="center">
-  <img src="./assets/selected-work.svg" width="100%" alt="Selected engineering and reproducibility work" />
-</p>
+## Selected public work
 
-**Engineering:** [AI Booking & Support Agent](https://github.com/hammadhaideer/ai-booking-agent)  
-**Research reproductions:** [AF-CLIP](https://github.com/hammadhaideer/af-clip-reproduced) · [APRIL-GAN](https://github.com/hammadhaideer/april-gan-reproduced) · [AnomalyCLIP](https://github.com/hammadhaideer/anomalyclip-reproduced) · [WinCLIP](https://github.com/hammadhaideer/winclip-reproduced)
+| Repository | Public scope |
+| --- | --- |
+| [BLAST-TSAD](https://github.com/hammadhaideer/BLAST-TSAD) | Causal streaming anomaly-score attribution, protocol documentation, and verification utilities. |
+| [WinCLIP reproduction](https://github.com/hammadhaideer/winclip-reproduced) | Prototype and Anomalib diagnostic runners, with reported reference summaries and documented limitations. |
+| [AnomalyCLIP reproduction](https://github.com/hammadhaideer/anomalyclip-reproduced) | Final-layer and diagnostic evaluation records, provenance notes, and archive verification. |
+| [APRIL-GAN reproduction](https://github.com/hammadhaideer/april-gan-reproduced) | Zero-shot MVTec-AD and VisA evaluation artifacts and portable launch utilities. |
+| [AF-CLIP reproduction](https://github.com/hammadhaideer/af-clip-reproduced) | Compatibility wrapper and six-benchmark summary tables; raw-log evidence remains incomplete. |
+| [AI Booking & Support Agent](https://github.com/hammadhaideer/ai-booking-agent) | n8n and Gemini demo for FAQ responses, lead capture, and appointment-request records. |
 
-<sub>The research repositories contain independent reproduction and evaluation work. Original methods, code, checkpoints, and datasets remain attributed to their respective authors and licenses.</sub>
+The reproduction repositories distinguish original methods from my implementation, evaluation, and documentation work. Original software, model weights, and datasets retain their authors' attribution and licensing terms. Consult each repository's evidence and limitations before using its reported results.
 
-## Technical stack
+## Tools
 
-<p align="center">
-  <img src="./assets/stack-board.svg" width="100%" alt="Verified technical stack" />
-</p>
+Python, PyTorch, NumPy, pandas, scikit-learn, CLIP/OpenCLIP, Git, and reproducible evaluation scripts. Applied workflow work includes n8n and model-backed tool use.
 
-## Research output
+## Contact and writing
 
-<p align="center">
-  <img src="./assets/trajectory.svg" width="100%" alt="Current research output" />
-</p>
+I welcome research internship and PhD discussions in reliable machine learning and computer vision, including opportunities to develop robotics skills.
 
-- **Graduate Researcher, Xinjiang University** — computer vision and time-series anomaly detection.
-- **First-author manuscript under anonymous review at AAAI 2027.** Paper-specific details are intentionally omitted during review.
-- **First-author work for IEEE ICASSP 2027** on causal time-series anomaly detection, co-authored with Panpan Zheng.
-
-**Research interests:** efficient and adaptive foundation models, parameter-efficient fine-tuning, robust and test-time adaptation, model compression, efficient attention, and low-resource multilingual NLP.
-
-## Connect
-
-I am open to **remote AI Engineer roles, applied-AI internships, and research internships** where strong implementation and careful research matter together.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/hammad-ali-haider/"><strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:hammadhaideerr@gmail.com"><strong>hammadhaideerr@gmail.com</strong></a>
-</p>
+- Academic contact: [hammadhaideerr@stu.xju.edu.cn](mailto:hammadhaideerr@stu.xju.edu.cn)
+- Research portfolio and CV information: [hammadhaideer.github.io](https://hammadhaideer.github.io/)
+- Technical writing: [Medium](https://medium.com/@hammadhaideerr)
