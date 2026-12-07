@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+<title id="title">Hammad Ali Haider — Research profile</title>
+<desc id="desc">Academic profile header for an MSc researcher at Xinjiang University, focused on computer vision, anomaly detection and reliable machine learning.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fbff"/><stop offset="1" stop-color="#eaf1f8"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1d4e89"/><stop offset="1" stop-color="#3c83b9"/></linearGradient>
+</defs>
+<rect width="1280" height="340" rx="22" fill="url(#bg)"/>
+<rect x="0" y="0" width="12" height="340" rx="6" fill="url(#accent)"/>
+<g fill="none" stroke="#9bb4cc" stroke-width="1.2" opacity=".34">
+  <path d="M780 15 C900 75 830 130 950 180 S1110 265 1285 220"/>
+  <path d="M760 -8 C880 55 815 110 935 160 S1090 245 1285 200"/>
+  <path d="M800 45 C920 105 850 160 970 210 S1130 295 1285 250"/>
+  <path d="M850 0 C970 60 900 115 1020 165 S1180 250 1290 205"/>
+  <path d="M920 -10 C1040 50 970 105 1090 155 S1210 220 1290 185"/>
+</g>
+<g opacity=".7">
+  <path d="M855 240 L900 216 L945 230 L990 176 L1035 195 L1080 135 L1125 157 L1170 104 L1215 120" fill="none" stroke="#2d6d9e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M855 240 L900 216 L945 230 L990 176 L1035 195 L1080 135 L1125 157 L1170 104 L1215 120 L1215 286 L855 286 Z" fill="#cfe0ee" opacity=".38"/>
+  <g fill="#ffffff" stroke="#2d6d9e" stroke-width="2">
+    <circle cx="900" cy="216" r="5"/><circle cx="990" cy="176" r="5"/><circle cx="1080" cy="135" r="5"/><circle cx="1170" cy="104" r="5"/>
+  </g>
+  <circle cx="1080" cy="135" r="12" fill="none" stroke="#c06a52" stroke-width="2.5"/>
+</g>
+<text x="74" y="72" fill="#315a7c" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2.6">COMPUTER SCIENCE · XINJIANG UNIVERSITY</text>
+<text x="72" y="151" fill="#142b43" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="750" letter-spacing="-1.8">Hammad Ali Haider</text>
+<text x="76" y="193" fill="#526b82" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="500">MSc Researcher · Computer Science &amp; Technology</text>
+<rect x="76" y="229" width="3" height="42" rx="1.5" fill="#2f719f"/>
+<text x="94" y="247" fill="#1e3c59" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="650">Computer Vision</text>
+<circle cx="237" cy="242" r="3" fill="#7f9db6"/>
+<text x="253" y="247" fill="#1e3c59" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="650">Anomaly Detection</text>
+<circle cx="425" cy="242" r="3" fill="#7f9db6"/>
+<text x="441" y="247" fill="#1e3c59" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="650">Reliable Machine Learning</text>
+<text x="76" y="304" fill="#71879b" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing=".5">RESEARCH · REPRODUCIBLE EXPERIMENTS · OPEN SOURCE</text>
+</svg>
