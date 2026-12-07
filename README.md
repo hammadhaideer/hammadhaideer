@@ -19,7 +19,7 @@
 
 I am an MSc researcher in Computer Science and Technology at Xinjiang University, China. My work focuses on anomaly detection and reliable machine learning, particularly visual anomaly detection, streaming time-series analysis, and model adaptation under changing data conditions.
 
-I am interested in methods that can be evaluated carefully: controlled experiments, explicit protocols, statistical analysis, and public records that make both results and limitations inspectable. My first-author research on bounded-latency attribution of streaming time-series anomalies has been submitted to IEEE ICASSP 2027.
+I am interested in methods that can be evaluated carefully: controlled experiments, explicit protocols, statistical analysis, and public records that make both results and limitations inspectable. My first-author paper, “BLAST: Bounded-Latency Attribution of Streaming Time-Series Anomalies,” is currently under review at IEEE ICASSP 2027.
 
 ## Research interests
 
@@ -72,7 +72,7 @@ I am interested in methods that can be evaluated carefully: controlled experimen
 
 ## Applied AI project
 
-[AI Booking & Support Agent](https://github.com/hammadhaideer/ai-booking-agent) is an n8n and Google Gemini workflow for business FAQs, lead capture, conversation memory, and appointment-request records.
+[AI Booking & Support Agent](https://github.com/hammadhaideer/ai-booking-agent) is an n8n and Google Gemini workflow for business FAQs, lead capture, conversation memory, and appointment-request records. It stores records in n8n Data Tables; calendar availability checks and live booking confirmation are not implemented.
 
 ## Tools
 
